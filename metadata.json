@@ -1,0 +1,6 @@
+{
+  "name": "BASE MEMORY",
+  "description": "Train Your Memory. Build on Base. A fast, polished 12-card memory matching game inspired by the Base ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
